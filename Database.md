@@ -1,11 +1,11 @@
-## Database Interview Questions
+### Database Interview Questions
 
-## How to delete duplicate records in database.
+### How to delete duplicate records in database.
 
 - This works
 
 - DELETE dupes
-FROM MyTable dupes, MyTable fullTable
+ FROM MyTable dupes, MyTable fullTable
 WHERE dupes.dupField = fullTable.dupField 
 AND dupes.secondDupField = fullTable.secondDupField 
 AND dupes.uniqueField > fullTable.uniqueField
