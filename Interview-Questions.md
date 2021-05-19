@@ -4,7 +4,7 @@
 
 - This works
 
-DELETE dupes
+- DELETE dupes
 FROM MyTable dupes, MyTable fullTable
 WHERE dupes.dupField = fullTable.dupField 
 AND dupes.secondDupField = fullTable.secondDupField 
